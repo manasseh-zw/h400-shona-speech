@@ -1,0 +1,13 @@
+# Node / Bun
+node_modules/
+bun.lockb
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+
+# Local infrastructure secrets
+ops/livekit/.env

@@ -1,0 +1,77 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Distribution / packaging
+build/
+dist/
+downloads/
+eggs/
+*.egg-info/
+*.egg
+wheels/
+pip-wheel-metadata/
+
+# Virtual environments
+.venv/
+.venv-*/
+venv/
+ENV/
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Testing & coverage
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+
+# Type checkers & linters
+.mypy_cache/
+.ruff_cache/
+.dmypy.json
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS & editors
+.DS_Store
+Thumbs.db
+.idea/
+*.swp
+*.swo
+*~
+
+# Local data / scratch (pipeline outputs)
+/data/
+src/speaker_audit/
+
+# Test sample artifacts
+src/tests/audio/samples/
+src/tests/audio/speaker_audit/
+src/tests/audio/*.zip
+src/tests/audio/speaker_samples/
+src/tests/audio/normalization/input/*
+!src/tests/audio/normalization/input/.gitkeep
+src/tests/audio/normalization/output/*
+!src/tests/audio/normalization/output/.gitkeep
+
+# Gender classifier — training WAVs and generated model
+src/tests/audio/audit_speaker/gender_training_data/**/*.wav
+src/tests/audio/audit_speaker/gender_classifier_ecapa.pkl
+src/tests/audio/audit_speaker/gender_probe/
+
+# TTS curation artifacts
+src/tests/sna-tts-curation/tts_samples/
+src/tests/sna-tts-curation/*.zip
+src/tests/sna-tts-curation/*.wav
+
+/models
